@@ -1,5 +1,7 @@
 # bpe-tokenizer
 
+By William Lovequist
+
 A byte-pair encoding tokenizer, the idea behind how many language models split text.
 
 Python 3.8+, no dependencies.
